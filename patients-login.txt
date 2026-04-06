@@ -1,0 +1,14 @@
+Username:Rohan:Password:one:Age:45:Gender:Male:Mobile:9999999999:
+Username:Deepak:Password:two:Age:55:Gender:Male:Mobile:9999911111:
+Username:Seema:Password:three:Age:25:Gender:Female:Mobile:1212121212:
+Username:Mukesh:Password:four:Age:56:Gender:Male:Mobile:0000000000:
+Username:Ashish:Password:five:Age:40:Gender:Male:Mobile:8888888888:
+Username:Prakash:Password:six:Age:67:Gender:Male:Mobile:7777777777:
+Username:Pinky:Password:seven:Age:15:Gender:Female:Mobile:6666666666:
+Username:Samiksha:Password:eight:Age:47:Gender:Female:Mobile:4444444444:
+Username:Rudra:Password:nine:Age:15:Gender:Male:Mobile:5555555555:
+Username:Siddharth:Password:ten:Age:51:Gender:Male:Mobile:3333333333:
+Username:Robin:Password:eleven:Age:07:Gender:Male:Mobile:2222222222:
+Username:Twinkle:Password:twelve:Age:11:Gender:Female:Mobile:1111111111:
+Username:jyotir:Password:69:Age:18:Gender:male:Mobile:8866255901:
+Username:jinay:Password:J123:Age:18:Gender:male:Mobile:123123:

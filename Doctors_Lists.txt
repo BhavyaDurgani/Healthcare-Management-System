@@ -1,0 +1,20 @@
+Doctor_ID:01:Password:123:Name:Dr Abhyudysinh Barad:Entry_charge:345:Email_ID:jobs4abhyuday@gmail.com:Mobile_NO:9978667880:Qualification:Eyes_Specialists:
+Doctor_ID:02:Password:345:Name:Dr Paresh Sanjot:Entry_charge:400:Email_ID:pmsanjot@gmail.com:Mobile_NO:9979556705:Qualification:Eyes_Specialists:
+Doctor_ID:03:Password:678:Name:Dr Suresh Prajapati:Entry_charge:150:Email_ID: sureshprajapati1908@gmail.com:Mobile_NO:8238552820:Qualification:General_Physicist:
+Doctor_ID:04:Password:890:Name:Dr Jigar Mehta:Entry_charge:200:Email_ID:jigarmehtaa@gmail.com:Mobile_NO:9428310230:Qualification:General_Physicists:
+Doctor_ID:05:Password:111:Name:Dr Kiran Tirthani:Entry_charge:700:Email_ID: kiran_gopichandani@yahoo.com:Mobile_NO:8306820968:Qualification:Lungs_Specialists:
+Doctor_ID:06:Password:101:Name:Dr Dhaivat Mehta:Entry_charge:750:Email_ID:d3mehta@gmail.com:Mobile_NO:9898762598:Qualification:Lungs_Specialists:
+Doctor_ID:07:Password:113:Name:Dr Dhavnit Morakhiya:Entry_charge:1000:Email_ID: dhvanitmorkhiya001@gmail.com:Mobile_NO:9725667048:Qualification:Heart_Specialists:
+Doctor_ID:08:Password:153:Name:Dr Nakul Morakhiya:Entry_charge:1050:Email_ID: morakhiyanakul0056@gmail.com:Mobile_NO:9832567802:Qualification:Heart_Specialists:
+Doctor_ID:09:Password:231:Name:Dr Munira Mehta:Entry_charge:800:Email_ID:mehta0012@gmail.com:Mobile_NO:9925076586:Qualification:Bones_Specialists:
+Doctor_ID:10:Password:653:Name:Dr Tushar Agravat:Entry_charge:1200:Email_ID:tushar.agravat@gmail.com:Mobile_NO:8490968363:Qualification:Bones_Specialists:
+Doctor_ID:11:Password:432:Name:Dr Bhadresh Lalawani:Entry_charge:550:Email_ID: bhadreshlal5@gmail.com:Mobile_NO:8530089595:Qualification:ENT_Specialists:
+Doctor_ID:12:Password:145:Name:Dr Johnson Samuel:Entry_charge:400:Email_ID:johnson@gmail.com:Mobile_NO:9825221244:Qualification:ENT_Specialists:
+Doctor_ID:13:Password:115:Name:Dr Jagdish Chawla:Entry_charge:750:Email_ID:jagdish@gmail.com:Mobile_NO:7405284100:Qualification:Kidney_Specialists:
+Doctor_ID:14:Password:116:Name:Dr Naresh Joshi:Entry_charge:800:Email_ID:drnareshjoshi@gmail.com:Mobile_NO:9687619566:Qualification:Kidney_Specialists:
+Doctor_ID:15:Password:717:Name:Dr Ashok Thakkar:Entry_charge:200:Email_ID:drashok57@gmail.com:Mobile_NO:9638562531:Qualification:General_Physcist:
+Doctor_ID:16:Password:118:Name:Dr Suresh Parekh:Entry_charge:100:Email_ID:suresh12345@gmail.com:Mobile_NO:9925019568:Qualification:General_Physicists:
+Doctor_ID:17:Password:119:Name:Dr Mukesh Gangavani:Entry_charge:150:Email_ID : gangavani_mukesh@gmail.com:Mobile_NO:9687542030:Qualification:General_Physicists:
+Doctor_ID:18:Password:120:Name:Dr Jyotish Thcakker:Entry_charge:100 :Email_ID : jyotish12@gmail.com:Mobile_NO:9725667498:Qualification:General_Physicists:
+Doctor_ID:19:Password:121:Name:Dr Hiren Mehta:Entry_charge:150:Email_ID:mehta001@gmail.com:Mobile_NO:972466895:Qualification:General_Physicists:
+Doctor_ID:12345:Password:ABCD123:Name:Dr Manek:Entry_Charge:600:Email_ID:asdf@123:Mobile_NO:123123:Qualification:Kidney Specialist:
